@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header class="navbar">
+    <h1 class="logo">Cyber<span>Quiz</span></h1>
+    <a href="index.html#quiz-container"><button class="start-btn">Start Quiz</button></a>
+  </header>
+
+  <main class="quiz-container" id="quiz-container">
+    <div class="quiz-card" id="quizCard">
+      <h3 class="timerheading" id="timerheading">TIMER</h3>
+      <hr>
+      <p id="timer">10.00</p>
+      <hr>
+      <div id="wholequiz">
+      <h2 id="ques" class="question"></h2>
+      <div class="options">
+        <label class="option"><input type="radio" name="options" value="1" onclick="trigger()"><span id="opt1"></span></label>
+        <label class="option"><input type="radio" name="options" value="2" onclick="trigger()"><span id="opt2"></span></label>
+        <label class="option"><input type="radio" name="options" value="3" onclick="trigger()"><span id="opt3"></span></label>
+      <button id="btn" class="next-btn" disabled onclick="nextQuestion()">Next</button>
+      </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 CyberQuiz — Learn. Play. Win.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
